@@ -9,4 +9,4 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 <br>
 </p>
 
-[Project Proposal](https://github.com/MelissaBruno/arduino_glove_car/wiki/Project-Proposal)
+Our original project proposal can be found [here](https://github.com/MelissaBruno/arduino_glove_car/wiki/Project-Proposal).
