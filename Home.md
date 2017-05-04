@@ -8,5 +8,3 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 <img src="https://github.com/MelissaBruno/arduino_glove_car/blob/master/Media/car.png?raw=true">
 <br>
 </p>
-
-Our original project proposal can be found [here](https://github.com/MelissaBruno/arduino_glove_car/wiki/Project-Proposal).
