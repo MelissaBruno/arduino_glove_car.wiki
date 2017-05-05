@@ -10,6 +10,7 @@
 
 * Flex sensors (x2) ([Adafruit](https://www.adafruit.com/product/182))
 * 433 MHz Transmitter ([Amazon](https://www.amazon.com/gp/product/B017AYH5G0/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1))
+* 1000 ohm resistors (x2)
 * An old glove
 
 ### Car:
