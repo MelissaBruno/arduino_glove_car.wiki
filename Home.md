@@ -9,6 +9,6 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 <br>
 </p>
 
-**Melissa**: I build the car, created the code to control it, and the RF recieving and transmitting.
+**Melissa**: I built the car, created the code to control it, and the RF recieving and transmitting.
 
 **Aarron**:
