@@ -2,7 +2,7 @@
 
 **The links located on the sidebar will guide you through this project.**
 
-This project consists of three parts: a wearable glove, a car, and RF communication that allows us to control the car using the position of our hand.
+This project consists of three parts: a wearable glove, a car, and RF communication that allows us to control the car using the position of our hand. By closing or flexing your hand, the car can go forward, reverse, or turn. Additionally, an ultrasonic sensor detect objects in front of it. When approaching an obstacle, the car will stop until the controller turns it left, right, or reverses.
 
 <p align="center">
 <img src="https://github.com/MelissaBruno/arduino_glove_car/blob/master/Media/project_pic.png?raw=true">
