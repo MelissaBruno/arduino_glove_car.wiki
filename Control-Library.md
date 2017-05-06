@@ -1,1 +1,3 @@
-hi
+The Adafruit Motorshield library provides all the functionality needed to control multiple motors, however each function only controls one motor at a time. To control two motors simultaneously would require calling on two function each time.
+
+To combat this, we made a simple control library, The five functions either turn both motors on (forward and backwards) or off, or makes them turn by only turning one motor one.
