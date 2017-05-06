@@ -11,4 +11,10 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 
 **Melissa**: I built the car, created the code to control it (Control library), and the RF receiving and transmitting (Receiver.ino, Transmitter.ino).
 
-**Aarron**:
+**Aaron**:
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=XXH6UM3MXPE
+" target="_blank"><img src="https://github.com/MelissaBruno/arduino_glove_car/blob/master/Media/video_title.png?raw=true" 
+alt="IMAGE ALT TEXT HERE" width="402" height="217" border="10" /></a>
+</p>
