@@ -9,9 +9,9 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 <br>
 </p>
 
-**Melissa**: I built the car, created the code to control it (Control library), and the RF receiving and transmitting (Receiver.ino, Transmitter.ino).
+**Melissa**: Built the car, created the code to control it (Control library), and the RF receiving and transmitting (Receiver.ino, Transmitter.ino).
 
-**Aaron**:
+**Aaron**: Built glove and added commands to send to receiver for car control.
 
 ## Video
 <p align="center">
