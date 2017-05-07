@@ -4,6 +4,8 @@
 
 [The Circuit](https://github.com/MelissaBruno/arduino_glove_car/wiki/The-Circuit)
 
+[Testing](https://github.com/MelissaBruno/arduino_glove_car/wiki/Testing)
+
 **The Code**
 
 * [VirtualWire Library](https://github.com/MelissaBruno/arduino_glove_car/wiki/VirtualWire-Library)
