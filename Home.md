@@ -15,7 +15,7 @@ This project consists of three parts: a wearable glove, a car, and RF communicat
 
 ## Video
 <p align="center">
-<a href="https://www.youtube.com/watch?v=XXH6UM3MXPE
+<a href="https://www.youtube.com/watch?v=-mmGCFXgCxo
 " target="_blank"><img src="https://github.com/MelissaBruno/arduino_glove_car/blob/master/Media/video_title.png?raw=true" 
 alt="IMAGE ALT TEXT HERE" width="365" height="242" border="10" /></a>
 </p>
